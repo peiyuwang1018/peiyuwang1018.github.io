@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peiyu Wang | Robotics Portfolio</title>
+  <meta name="description" content="Personal portfolio for robotics, mechanical design, CAD, and mechatronic prototyping.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="side-nav" aria-label="Section navigation">
+    <a href="#intro" class="side-nav-link is-active">Intro</a>
+    <a href="#formal-projects" class="side-nav-link">Formal Projects</a>
+    <a href="#rm-design" class="side-nav-link">RM Robot Design</a>
+    <a href="#interest-projects" class="side-nav-link">Other Builds</a>
+    <a href="#team-life" class="side-nav-link">Memory Gallery</a>
+    <a href="#hobbies" class="side-nav-link">Hobbies</a>
+    <a href="#current-focus" class="side-nav-link">Current Focus</a>
+  </nav>
+
+  <div class="page-shell">
+    <!-- Intro / first screen -->
+    <header class="intro section-divider" id="intro" data-section>
+      <div class="intro-layout">
+        <div class="intro-media">
+          <!-- Replace this portrait URL with your own image -->
+          <img class="portrait" src="portrait.jpg" alt="Portrait of Peiyu Wang">
+        </div>
+
+        <div class="intro-copy">
+          <h1 class="name-title">
+            <span class="name-latin">Peiyu Wang</span>
+            <span class="name-cjk" lang="zh-Hans">汪沛宇</span>
+          </h1>
+          <p class="hometown-line">
+            <span class="country-chip">Hometown</span>
+            <span class="location-text">Tongling, Anhui, CHINA</span>
+          </p>
+          <p class="role-line"> Mechanical Design / Mechatronics / Robotics </p>
+          <p class="bio">
+            I am a mechatronics student focused on mechanical design for robotics, CAD-based development,
+            and prototype-oriented engineering work. My interests include wearable robotics, dexterous
+            mechanisms, robot modules, and practical mechatronic systems that can be built and tested.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+          <section class="intro-block">
+            <h2>Education</h2>
+            <div class="education-list">
+              <div class="education-item">
+                <div class="edu-logo-slot">
+                  <img src="kit-logo.svg" alt="KIT logo">
+                </div>
+                <div class="education-copy">
+                  <p class="education-degree">M.Sc. in Mechatronics and Information Technology</p>
+                  <p class="education-school">Karlsruhe Institute of Technology (KIT)</p>
+                </div>
+              </div>
+              <div class="education-item">
+                <div class="edu-logo-slot">
+                  <img src="cqu-logo.svg" alt="Chongqing University logo">
+                </div>
+                <div class="education-copy">
+                  <p class="education-degree">B.Eng. in Mechatronics Engineering</p>
+                  <p class="education-school">Chongqing University</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="intro-block">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path d="M4 6.75h16a1.25 1.25 0 0 1 1.25 1.25v8A1.25 1.25 0 0 1 20 17.25H4A1.25 1.25 0 0 1 2.75 16V8A1.25 1.25 0 0 1 4 6.75Zm0 1.5a.25.25 0 0 0-.25.25v.2l8.25 5.73 8.25-5.73v-.2a.25.25 0 0 0-.25-.25H4Zm16.25 2.28-7.54 5.23a1.25 1.25 0 0 1-1.42 0L3.75 10.53V16c0 .14.11.25.25.25h16c.14 0 .25-.11.25-.25v-5.47Z"></path>
+                  </svg>
+                </span>
+                <div class="contact-copy">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:peiyu.wang@student.kit.edu">peiyu.wang@student.kit.edu</a>
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path d="M6.62 3.75a1.5 1.5 0 0 1 1.53.35l1.74 1.74c.5.5.58 1.27.2 1.86L8.86 9.58a.75.75 0 0 0 .08.92 14.6 14.6 0 0 0 4.56 4.56.75.75 0 0 0 .92.08l1.88-1.23a1.5 1.5 0 0 1 1.86.2l1.74 1.74a1.5 1.5 0 0 1 .35 1.53l-.38 1.13A2.25 2.25 0 0 1 17.73 21a15.98 15.98 0 0 1-14.73-14.73 2.25 2.25 0 0 1 1.49-2.13l1.13-.39Z"></path>
+                  </svg>
+                </span>
+                <div class="contact-copy">
+                <span class="contact-label">Telephone</span>
+                  <a href="tel:+491742595103">+49 174 2595103</a>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Formal projects -->
+      <section class="content-section section-divider" id="formal-projects" data-section aria-labelledby="formal-projects-title">
+        <div class="section-heading">
+          <p class="section-index">01</p>
+          <div>
+            <h2 id="formal-projects-title">Formal Projects</h2>
+            <p>University, internship, competition, and collaborative engineering work with clear mechanical scope.</p>
+          </div>
+        </div>
+
+        <div class="project-list">
+          <!-- Duplicate a full article.project-card block to add more projects -->
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/4-exosuit/0-exosuit-upper wearing.png" alt="Cable-driven exosuit upper-body drive unit prototype" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">Startup Project</p>
+                  <p class="project-time">Jan 2026 – Mar 2026</p>
+                </div>
+                <h3>Cable-Driven Exosuit</h3>
+                <p class="project-subtitle">A cable-driven upper-body drive unit developed for soft lower-limb exosuit testing, with iterative redesign of the actuation layout.</p>
+                <div class="people-strip" aria-label="Project collaborators">
+                  <span class="people-label">Collaborators:</span>
+                  <span class="person-badge person-badge--silver">Haoting Feng</span>
+                  <span class="person-badge">Junfeng Hao</span>
+                  <span class="person-badge">Chenxi Jiang</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> An upper-body cable-driven drive unit for soft lower-limb exosuit testing, developed through two design iterations.</li>
+                    <li><strong>My work:</strong> Designed the first-generation winch-based scheme and the second-generation chain-driven cable-transfer scheme, and added a lead-screw-based travel and tension compensation mechanism.</li>
+                    <li><strong>Engineering problem solved:</strong> Resolved cable slip-out in the original winch-based scheme and refined the cable exit angle to avoid excessive bending stress in the Bowden tube under tension.</li>
+                    <li><strong>Tools used:</strong> Fusion 360</li>
+                  </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--triptych">
+                  <figure><img src="pictures/4-exosuit/exosuit-upper wearing2.png" alt="Upper-body drive unit second-generation prototype" data-lightbox-image><figcaption>Upper-Body Drive Unit (v2)</figcaption></figure>
+                  <figure><img src="pictures/4-exosuit/cable friction test of v1.png" alt="Cable friction test of first-generation exosuit drive unit" data-lightbox-image><figcaption>Cable Friction Test (v1)</figcaption></figure>
+                  <figure><img src="pictures/4-exosuit/walking test of v1.png" alt="Walking test of first-generation exosuit drive unit" data-lightbox-image><figcaption>Walking Test (v1)</figcaption></figure>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/1-uav/0-design.png" alt="Compact tethered underwater robot design overview" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">National-level Undergraduate Innovation Training Project</p>
+                  <p class="project-time">Jun 2021 – Dec 2022</p>
+                </div>
+                <h3 class="project-title-single-line">Compact Tethered UAV with Underactuated Gripper</h3>
+                <p class="project-subtitle">Compact tethered underwater robotic platform integrating propulsion, sealing interfaces, embedded electronics, and an underactuated gripper for controlled grasping tests.</p>
+                <div class="people-strip" aria-label="Project collaborators and mentors">
+                  <span class="people-label">Collaborators:</span>
+                  <span class="person-badge">Cheng Cao</span>
+                  <span class="person-badge">Yibo Zhou</span>
+                  <span class="person-badge person-badge--gold">Fuqiang Liu</span>
+                  <span class="person-badge person-badge--silver">Bin Zhao</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> A compact tethered underwater robot with propulsion, embedded electronics, sealing interfaces, and an underactuated gripper for controlled grasping tests.</li>
+                    <li><strong>My work:</strong> Designed the complete mechanical layout of the robot, including the body structure, housing and sealing interfaces, and gripper integration.</li>
+                    <li><strong>Engineering problem solved:</strong> Integrated an underactuated gripper into a compact underwater platform while balancing internal packaging, sealing, and front-end layout constraints.</li>
+                    <li><strong>Tools used:</strong> SolidWorks</li>
+                  </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--evidence">
+                  <figure><img src="pictures/1-uav/1-structure.png" alt="System architecture of the underwater robot" data-lightbox-image><figcaption>System Architecture</figcaption></figure>
+                  <figure><img src="pictures/1-uav/uav-gripper design.png" alt="Underactuated gripper design" data-lightbox-image><figcaption>Underactuated Gripper Design</figcaption></figure>
+                  <figure><img src="pictures/1-uav/uav-sealing design.png" alt="Sealing and internal packaging design" data-lightbox-image><figcaption>Sealing and Internal Packaging</figcaption></figure>
+                  <figure><img src="pictures/1-uav/uav-gripper grasp performance.png" alt="Grasp test and prototype evidence" data-lightbox-image><figcaption>Grasp Test / Prototype Evidence</figcaption></figure>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/2-gearbox/0-planetary gearbox.png" alt="NW planetary gearbox joint module prototype" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">Internship</p>
+                  <p class="project-time">Feb 2024 – May 2024</p>
+                </div>
+                <h3>NW Planetary Gearbox Joint Module Internship</h3>
+                <p class="project-subtitle">Internship project on a compact NW planetary gearbox joint module for assistive robotics, covering verification, manufacturability adaptation, assembly, and testing.</p>
+                <div class="people-strip" aria-label="Company affiliation">
+                  <span class="people-label">Company:</span>
+                  <span class="person-badge person-badge--red">WUJI Technology Co., Ltd.</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> An internship project on a compact NW planetary gearbox joint module for a powered exoskeleton application.</li>
+                    <li><strong>My work:</strong> Supported gearbox verification, CNC-part tolerance design, engineering drawings, manufacturability refinement, prototype assembly, and testing.</li>
+                    <li><strong>Engineering problem solved:</strong> Helped bridge design and prototype delivery by addressing gear validation, structural precision, and manufacturability constraints.</li>
+                    <li><strong>Tools used:</strong> Fusion 360, KISSsoft, Ansys Workbench</li>
+                  </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--triptych">
+                  <figure><img src="pictures/2-gearbox/gears.png" alt="Gear samples and components" data-lightbox-image><figcaption>Gear Samples and Components</figcaption></figure>
+                  <figure><img src="pictures/2-gearbox/assembly work.png" alt="Prototype assembly work" data-lightbox-image><figcaption>Prototype Assembly Work</figcaption></figure>
+                  <figure><img src="pictures/2-gearbox/failure check with microscope.png" alt="Inspection and failure check" data-lightbox-image><figcaption>Inspection and Failure Check</figcaption></figure>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/3-gripper/4finger.jpg" alt="Variable-stiffness four-finger gripper overall render" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">University Project / Manipulation</p>
+                  <p class="project-time">Jun 2021 – Dec 2022</p>
+                </div>
+                <h3>Variable-Stiffness Four-Finger Gripper</h3>
+                <p class="project-subtitle">A four-finger parallel gripper end-effector for a collaborative robot arm, developed as an experimental platform for studying optimal grasping strategies based on form closure.</p>
+                <div class="people-strip" aria-label="Project collaborators">
+                  <span class="people-label">Collaborator:</span>
+                  <span class="person-badge">Zhuoyue Li</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> A four-finger gripper with two switchable modes: a fully rigid mode and an adaptive compliant mode.</li>
+                    <li><strong>My work:</strong> Designed the dual-layer timing-belt translational drive, the finger-base structure, and the interface mechanisms, and organized the testing documentation.</li>
+                    <li><strong>Engineering problem solved:</strong> Improved grasp controllability through a manufacturable mechanism design that supports both rigid and adaptive grasping modes.</li>
+                    <li><strong>Tools used:</strong> SolidWorks</li>
+                  </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--triptych">
+                  <figure><img src="pictures/3-gripper/gripper.png" alt="Two-finger design view of the gripper" data-lightbox-image><figcaption>Design with 2 Fingers</figcaption></figure>
+                  <figure><img src="pictures/3-gripper/assem.jpeg" alt="Assembly and prototype view of the four-finger gripper" data-lightbox-image><figcaption>Assembly / Prototype View</figcaption></figure>
+                  <figure><img src="pictures/3-gripper/bottom structure.png" alt="Lower structure detail of the four-finger gripper" data-lightbox-image><figcaption>Lower Structure Detail</figcaption></figure>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- RM robot design -->
+      <section class="content-section section-divider" id="rm-design" data-section aria-labelledby="rm-design-title">
+        <div class="section-heading">
+          <p class="section-index">02</p>
+          <div>
+            <h2 id="rm-design-title">RM Robot Design</h2>
+            <p>RoboMaster robot-design work, subsystem engineering, and competition-oriented mechanical development collected in one dedicated section.</p>
+          </div>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/5-robomaster/2024 fps player.png" alt="Swerve infantry robot design and competition-related image" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">RoboMaster Subsystem</p>
+                  <p class="project-time">2024</p>
+                </div>
+                <h3>Swerve Infantry Robot: Lightweight Modernized Design</h3>
+                <p class="project-subtitle">Subsystem design study for a more modern lightweight RoboMaster infantry robot, including a generatively designed SLM gimbal bracket and longer-travel suspension layout.</p>
+                <div class="people-strip" aria-label="Project collaborators">
+                  <span class="people-label">Collaborators:</span>
+                  <span class="person-badge">Yuming Qin</span>
+                  <span class="person-badge">Xu He</span>
+                </div>
+                <p class="project-note">Acknowledgement: Yujie Wu (initial design inspiration)</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> A RoboMaster subsystem project exploring a modern lightweight infantry-robot direction with updated gimbal and suspension architecture.</li>
+                    <li><strong>What I designed:</strong> Lightweight structural concepts, a generatively designed aluminum-alloy SLM gimbal bracket, and a Watts-link upper/lower suspension layout with longer travel accommodation.</li>
+                    <li><strong>Engineering problem solved:</strong> Reduced structural mass while keeping stiffness, serviceability, and suspension packaging practical for a competition robot platform.</li>
+                    <li><strong>Tools used:</strong> CAD iteration, subsystem packaging studies, lightweight-structure exploration, and assembly-oriented design refinement.</li>
+                    <li><strong>Prototype / testing / assembly evidence:</strong> Design studies, subsystem layout reviews, and competition-context integration work.</li>
+                    <li><strong>My personal contribution:</strong> Mechanical concept development and subsystem-level design refinement for a lighter and more modern infantry platform.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/5-robomaster/2021individual.png" alt="Hero robot mechanism and launcher related image" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">RoboMaster Subsystem</p>
+                  <p class="project-time">2024</p>
+                </div>
+                <h3>Hero Robot: Launcher and Adaptive Suspension Mechanisms</h3>
+                <p class="project-subtitle">Subsystem work covering a three-friction-wheel launcher, adaptive suspension for a mecanum-wheel chassis, and recoil-resistant mechanism ideas.</p>
+                <div class="people-strip" aria-label="Project collaborators">
+                  <span class="people-label">Collaborator:</span>
+                  <span class="person-badge">Ruilong Hong</span>
+                </div>
+                <p class="project-note">Acknowledgements: Jiajian Fu (lead-screw pitch concept), SJTU / Shanghai Jiao Tong University</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> A RoboMaster subsystem project centered on the hero robot, focusing on the launcher module and adaptive suspension mechanisms.</li>
+                    <li><strong>What I designed:</strong> Launcher-related mechanism work, adaptive suspension concepts for a mecanum chassis, and a lead-screw pitch self-locking solution to resist launch recoil.</li>
+                    <li><strong>Engineering problem solved:</strong> Improved launcher stability and chassis adaptability while reducing the risk of recoil-driven structural disturbance.</li>
+                    <li><strong>Tools used:</strong> CAD iteration, mechanism studies, structural layout refinement, and subsystem-level engineering coordination.</li>
+                    <li><strong>Prototype / testing / assembly evidence:</strong> Concept validation, subsystem integration work, and design refinements informed by RoboMaster use conditions.</li>
+                    <li><strong>My personal contribution:</strong> Mechanical design participation across launcher and suspension mechanisms, with emphasis on practical integration and recoil resistance.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card>
+            <button class="project-toggle" type="button" aria-expanded="false">
+              <span class="toggle-icon" aria-hidden="true"></span>
+              <span class="sr-only">Expand project details</span>
+            </button>
+            <div class="project-summary">
+              <div class="project-main-image">
+                <img src="pictures/5-robomaster/2026 group.jpg" alt="RoboMaster wheel-leg robot project related team and robot image" data-lightbox-image>
+              </div>
+              <div class="project-main-copy">
+                <div class="project-meta">
+                  <p class="project-type">Team Project / Robotics Competition</p>
+                  <p class="project-time">2024</p>
+                </div>
+                <h3>RoboMaster Wheel-Leg Robot Project</h3>
+                <p class="project-subtitle">Competition robot development with emphasis on modular mechanical architecture, hands-on integration, and repeated refinement under team use.</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="detail-grid detail-grid--stacked">
+                <div class="detail-text">
+                  <ul class="detail-list">
+                    <li><strong>What it is:</strong> A wheel-leg robot platform prepared for team development and competition tasks in a RoboMaster context.</li>
+                    <li><strong>What I designed:</strong> Mechanical subassemblies, interface updates, and protective structures for a modular competition robot architecture.</li>
+                    <li><strong>Engineering problem solved:</strong> Reduced maintenance friction and improved module clarity for repeated assembly, repair, and iteration.</li>
+                    <li><strong>Tools used:</strong> Fusion 360, subsystem integration work, workshop fabrication coordination, and assembly revisions.</li>
+                    <li><strong>Prototype / testing / assembly evidence:</strong> Team assembly sessions, repairs, and repeated adjustment during preparation and use.</li>
+                    <li><strong>My personal contribution:</strong> Module design, integration support, and hands-on iteration work inside the competition robot workflow.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Other builds / explorations -->
+      <section class="content-section section-divider" id="interest-projects" data-section aria-labelledby="interest-projects-title">
+        <div class="section-heading">
+          <p class="section-index">03</p>
+          <div>
+            <h2 id="interest-projects-title">Other Builds / Explorations</h2>
+            <p>Smaller builds, exploratory designs, course work, and subsystem-level engineering attempts that do not need the full expanded case-study format.</p>
+          </div>
+        </div>
+
+        <div class="build-grid">
+          <!-- Duplicate one full article.build-card block to add more compact project notes -->
+          <article class="build-card">
+            <img class="build-image" src="pictures/Other Builds  Explorations/printer.jpg" alt="Voron 3D printer DIY assembly image">
+            <div class="build-copy">
+              <div class="build-head">
+                <p class="build-category">DIY Build</p>
+                <p class="build-year">2022</p>
+              </div>
+              <h3>Voron 3D Printer DIY Assembly</h3>
+              <p class="build-summary">A hands-on DIY assembly project centered on building and understanding a Voron printer system, with attention to structure, motion components, and practical setup details.</p>
+            </div>
+          </article>
+
+          <article class="build-card">
+            <img class="build-image" src="https://placehold.co/960x720/f1f2f4/222222?text=Gear+Machine+Vision" alt="Gear parameter identification placeholder">
+            <div class="build-copy">
+              <div class="build-head">
+                <p class="build-category">Course Project</p>
+                <p class="build-year">2025</p>
+              </div>
+              <h3>Gear Parameter Identification with Classical Machine Vision</h3>
+              <p class="build-summary">A course-design project focused on identifying gear parameters using traditional machine-vision methods rather than deep learning, with emphasis on geometric feature extraction and engineering interpretation.</p>
+            </div>
+          </article>
+
+          <article class="build-card">
+            <img class="build-image" src="pictures/Other Builds  Explorations/robotfish.png" alt="Robotic fish concept design cover image">
+            <div class="build-copy">
+              <div class="build-head">
+                <p class="build-category">Concept Build</p>
+                <p class="build-year">2022</p>
+              </div>
+              <h3>Robotic Fish Concept Design</h3>
+              <p class="build-summary">A concept-design project developed to support a student innovation project, focused on compact body layout, internal packaging, and bio-inspired propulsion structure for a robotic fish platform.</p>
+            </div>
+          </article>
+
+          <article class="build-card">
+            <img class="build-image" src="pictures/Other Builds  Explorations/tennis server.jpg" alt="Tennis ball machine related project image">
+            <div class="build-copy">
+              <div class="build-head">
+                <p class="build-category">DIY Build</p>
+                <p class="build-year">2023</p>
+              </div>
+              <h3>Tennis Ball Machine</h3>
+              <p class="build-summary">A DIY build exploring practical ball-feeding and launch mechanisms for repeated tennis practice, with attention to structure, motion components, and controllable delivery.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Memory gallery -->
+      <section class="content-section section-divider" id="team-life" data-section aria-labelledby="team-title">
+        <div class="section-heading">
+          <p class="section-index">04</p>
+          <div>
+            <h2 id="team-title">Memory Gallery</h2>
+            <p>A gallery of selected memories, team moments, workshop scenes, competition records, and personal photos that matter to me.</p>
+          </div>
+        </div>
+
+        <div class="life-grid">
+          <article class="memory-card" data-memory-card>
+            <div class="memory-media">
+              <button class="memory-arrow memory-arrow--prev" type="button" aria-label="Previous image">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <img class="memory-image" src="pictures/gallery/robomaster1-photo2024.jpg" alt="RoboMaster photo 1" data-lightbox-image>
+              <button class="memory-arrow memory-arrow--next" type="button" aria-label="Next image">
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="life-copy">
+              <h3>RoboMaster</h3>
+              <div class="memory-dots" aria-label="RoboMaster images">
+                <button class="memory-dot is-active" type="button" aria-label="Show image 1" data-src="pictures/gallery/robomaster1-photo2024.jpg" data-alt="RoboMaster photo 1"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 2" data-src="pictures/gallery/robomaster2-photo2021.png" data-alt="RoboMaster photo 2"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 3" data-src="pictures/gallery/robomaster3-photo2024-fps.png" data-alt="RoboMaster photo 3"></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="memory-card" data-memory-card>
+            <div class="memory-media">
+              <button class="memory-arrow memory-arrow--prev" type="button" aria-label="Previous image">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <img class="memory-image" src="pictures/gallery/teammates1.jpg" alt="Teammates and group photo 1" data-lightbox-image>
+              <button class="memory-arrow memory-arrow--next" type="button" aria-label="Next image">
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="life-copy">
+              <h3>Teammates / Group</h3>
+              <div class="memory-dots" aria-label="Teammates and group images">
+                <button class="memory-dot is-active" type="button" aria-label="Show image 1" data-src="pictures/gallery/teammates1.jpg" data-alt="Teammates and group photo 1"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 2" data-src="pictures/gallery/teammate2.jpg" data-alt="Teammates and group photo 2"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 3" data-src="pictures/gallery/teammates3.jpg" data-alt="Teammates and group photo 3"></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="memory-card" data-memory-card>
+            <div class="memory-media">
+              <button class="memory-arrow memory-arrow--prev" type="button" aria-label="Previous image">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <img class="memory-image" src="pictures/gallery/old workshop at home.jpg" alt="Workshop and lab spaces photo 1" data-lightbox-image>
+              <button class="memory-arrow memory-arrow--next" type="button" aria-label="Next image">
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="life-copy">
+              <h3>Home Workshop / Lab Spaces</h3>
+              <div class="memory-dots" aria-label="Workshop and lab spaces images">
+                <button class="memory-dot is-active" type="button" aria-label="Show image 1" data-src="pictures/gallery/old workshop at home.jpg" data-alt="Workshop and lab spaces photo 1"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 2" data-src="pictures/gallery/RM lab1-old lab.jpg" data-alt="Workshop and lab spaces photo 2"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 3" data-src="pictures/gallery/RM lab2-museum corner.jpg" data-alt="Workshop and lab spaces photo 3"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 4" data-src="pictures/gallery/RM lab2-new lab.jpg" data-alt="Workshop and lab spaces photo 4"></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="memory-card" data-memory-card>
+            <div class="memory-media">
+              <button class="memory-arrow memory-arrow--prev" type="button" aria-label="Previous image">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <img class="memory-image" src="pictures/gallery/pet1.jpg" alt="Cat photo 1" data-lightbox-image>
+              <button class="memory-arrow memory-arrow--next" type="button" aria-label="Next image">
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="life-copy">
+              <h3>Cat: Nana (R.I.P &#128367;)</h3>
+              <div class="memory-dots" aria-label="Cat images">
+                <button class="memory-dot is-active" type="button" aria-label="Show image 1" data-src="pictures/gallery/pet1.jpg" data-alt="Cat photo 1"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 2" data-src="pictures/gallery/pet2.jpg" data-alt="Cat photo 2"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 3" data-src="pictures/gallery/pet3.jpg" data-alt="Cat photo 3"></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="memory-card" data-memory-card>
+            <div class="memory-media">
+              <button class="memory-arrow memory-arrow--prev" type="button" aria-label="Previous image">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <img class="memory-image" src="pictures/gallery/birder1.jpg" alt="Birding photo 1" data-lightbox-image>
+              <button class="memory-arrow memory-arrow--next" type="button" aria-label="Next image">
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="life-copy">
+              <h3>Birding</h3>
+              <div class="memory-dots" aria-label="Birding images">
+                <button class="memory-dot is-active" type="button" aria-label="Show image 1" data-src="pictures/gallery/birder1.jpg" data-alt="Birding photo 1"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 2" data-src="pictures/gallery/birder2.jpg" data-alt="Birding photo 2"></button>
+                <button class="memory-dot" type="button" aria-label="Show image 3" data-src="pictures/gallery/birder3.jpg" data-alt="Birding photo 3"></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Hobbies -->
+      <section class="content-section" id="hobbies" data-section aria-labelledby="hobbies-title">
+        <div class="section-heading">
+          <p class="section-index">05</p>
+          <div>
+            <h2 id="hobbies-title">Hobbies / Personal Side</h2>
+            <p>A lighter section to show a broader personal profile without breaking the engineering tone of the page.</p>
+          </div>
+        </div>
+
+        <div class="hobby-grid">
+          <article class="hobby-card">
+            <h3 class="icon-title"><span class="icon-box" aria-hidden="true">🐦</span><span>Birding</span></h3>
+            <p>A long-term birding interest, with a strong habit of photographing birds in the field. I am especially drawn to raptors, small woodland birds, and waterbirds, and I have been gradually building a personal archive of species records, field photos, and birding locations.</p>
+          </article>
+          <article class="hobby-card">
+            <h3 class="icon-title"><span class="icon-box" aria-hidden="true">📷</span><span>Photography</span></h3>
+            <p>Mostly focused on nature and ecological photography, especially documenting birds and their habitats. I also enjoy photographing cities, architecture, and everyday human scenes, and I am still learning to do that better. Portrait photography, well, is probably not my strength.</p>
+          </article>
+          <article class="hobby-card">
+            <h3 class="icon-title"><span class="icon-box" aria-hidden="true">🎾</span><span>Tennis</span></h3>
+            <p>A long-standing sport interest since childhood, partly inspired by Roger Federer. I enjoy the independence and elegance of tennis, as well as its healthy balance between aerobic endurance and explosive movement.</p>
+          </article>
+          <article class="hobby-card">
+            <h3 class="icon-title"><span class="icon-box" aria-hidden="true">⚽</span><span>Football</span></h3>
+            <p>A lifelong football fan of FC Barcelona, also happy to support KSC in Germany. After hip replacement surgery I can no longer play, but still deeply enjoy watching matches.</p>
+          </article>
+          <article class="hobby-card">
+            <h3 class="icon-title"><span class="icon-box" aria-hidden="true">⛰️</span><span>Travelling &amp; Hiking</span></h3>
+            <p>I enjoy traveling and hiking, especially when they connect with nature observation, photography, and time outdoors.</p>
+          </article>
+          <article class="hobby-card">
+            <h3 class="icon-title"><span class="icon-box" aria-hidden="true">🎮</span><span>Overwatch</span></h3>
+            <p>I enjoy the teamwork, fast decision-making, and coordinated rhythm of the game. I mainly play tank, especially Wrecking Ball. I also play support from time to time, but mostly just Ana.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="current-focus" data-section aria-labelledby="current-focus-title">
+        <div class="section-heading">
+          <p class="section-index">06</p>
+          <div>
+            <h2 id="current-focus-title">Currently Exploring</h2>
+            <p>Updated 12/04/2026</p>
+          </div>
+        </div>
+
+        <div class="focus-list">
+          <article class="focus-item">
+            <div class="focus-row">
+              <span class="icon-box" aria-hidden="true">🐦</span>
+              <p>I am currently building a birding archive website/app that can import eBird data and make it easier to organize bird photos, birding records, and birding-location maps.</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="focus-row">
+              <span class="icon-box" aria-hidden="true">🤖</span>
+              <p>I am interested in the practical use of large language models and AI tools, and I want to deploy a “Clawedbot” style site for generating and publishing technical articles.</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="focus-row">
+              <span class="icon-box" aria-hidden="true">🦾</span>
+              <p>I am currently learning ROS and hope to develop a deeper understanding of robot-arm control and embodied intelligence.</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="focus-row">
+              <span class="icon-box" aria-hidden="true">🧠</span>
+              <p>I am interested in reinforcement learning for training robot motion strategies.</p>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="focus-row">
+              <span class="icon-box" aria-hidden="true">🌱</span>
+              <p>I hope to successfully get through my first semester at KIT.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer" aria-label="Site footer">
+        <p>@ PeiyuWang 2026</p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="lightbox" id="image-lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close image viewer" data-lightbox-close>&times;</button>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Expanded project image" data-lightbox-close>
+      <img class="lightbox-image" src="" alt="">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

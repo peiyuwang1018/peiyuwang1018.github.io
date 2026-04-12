@@ -1,0 +1,468 @@
+# Portfolio content configuration
+# Edit text, labels, collaborators, company names, years, and image paths here.
+# Current site HTML does NOT automatically read this file yet.
+# Next step: ask Codex to refactor index.html/script.js so the site renders content from this config.
+
+site:
+  page_title: "Peiyu Wang | Robotics Portfolio"
+  meta_description: "Personal portfolio for robotics, mechanical design, CAD, and mechatronic prototyping."
+
+hero:
+  portrait_image: "portrait.jpg"
+  name_en: "Peiyu Wang"
+  name_zh: "汪沛宇"
+  hometown_label: "Hometown"
+  hometown_text: "Tongling, Anhui, CHINA"
+  role_line: "Mechanical Design / Mechatronics / Robotics"
+  bio: >
+    I am a mechatronics student focused on mechanical design for robotics,
+    CAD-based development, and prototype-oriented engineering work. My interests
+    include wearable robotics, dexterous mechanisms, robot modules, and practical
+    mechatronic systems that can be built and tested.
+
+education:
+  - degree: "M.Sc. in Mechatronics and Information Technology"
+    school: "Karlsruhe Institute of Technology (KIT)"
+    logo: "kit-logo.svg"
+  - degree: "B.Eng. in Mechatronics Engineering"
+    school: "Chongqing University"
+    logo: "cqu-logo.svg"
+
+contact:
+  title: "Contact"
+  items:
+    - label: "Email"
+      value: "peiyu.wang@student.kit.edu"
+      href: "mailto:peiyu.wang@student.kit.edu"
+      icon: "mail"
+    - label: "Telefone"
+      value: "+49 174 2595103"
+      href: "tel:+491742595103"
+      icon: "phone"
+
+sections:
+  formal_projects:
+    number: "01"
+    title: "Formal Projects"
+    description: >
+      University, internship, competition, and collaborative engineering work
+      with clear mechanical scope.
+    items:
+      - slug: "cable-driven-exoskeleton"
+        enabled: false
+        type: "Mechanism Study"
+        time: ""
+        title: "Cable-Driven Exoskeleton Drive Unit"
+        subtitle: "Packaging study for tendon routing and compact actuator placement."
+        people_label: ""
+        people: []
+        cover:
+          image: "https://placehold.co/960x640/f1f2f4/222222?text=Cable-Driven+Unit"
+          alt: "Cable driven unit placeholder"
+          label: ""
+        summary_brief: >
+          Investigated pulley arrangement, tension paths, and serviceable packaging
+          for a compact cable-driven assist module.
+        details:
+          intro: >
+            Placeholder for a mechanism-focused side project with enough structure
+            to later add photos, CAD views, and test evidence.
+          what_it_is: >
+            A cable-driven drive unit concept for wearable robotics experiments.
+          what_i_designed: >
+            Pulley arrangement, cable path layout, enclosure structure, and mount interfaces.
+          engineering_problem_solved: >
+            Reduced routing complexity and improved access for tension adjustment.
+          tools_used: >
+            Fusion 360, pulley-path studies, prototype-oriented iteration.
+          prototype_testing_assembly_evidence: >
+            CAD route checks, tension mockups, and basic assembly planning.
+          personal_contribution: >
+            Independent mechanism exploration and structural packaging work.
+        gallery:
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Cable+Routing"
+            alt: "Cable routing placeholder"
+            caption: "Cable routing study for compact packaging."
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Pulley+Interface"
+            alt: "Pulley interface placeholder"
+            caption: "Pulley interface and enclosure interface concept."
+
+      - slug: "uav"
+        enabled: true
+        type: "National-level Undergraduate Innovation Training Project"
+        time: "Jun 2021 – Dec 2022"
+        title: "Compact Tethered UAV with Underactuated Gripper"
+        subtitle: >
+          Compact tethered underwater robotic platform integrating propulsion,
+          sealing interfaces, embedded electronics, and an underactuated gripper
+          for controlled grasping tests.
+        people_label: "Collaborators"
+        people:
+          - name: "Cheng Cao"
+            style: "white"
+          - name: "Yibo Zhou"
+            style: "white"
+          - name: "Fuqiang Liu"
+            style: "gold"
+          - name: "Bin Zhao"
+            style: "silver"
+        cover:
+          image: "pictures/1-uav/0-design.png"
+          alt: "Compact tethered underwater robot design overview"
+          label: "UAV"
+        details:
+          what_it_is: >
+            A compact tethered underwater robot integrating propulsion, embedded
+            electronics, sealing interfaces, and an underactuated gripper for object
+            grasping in controlled tank tests.
+          what_i_designed: >
+            Complete mechanical system design of the robot, including body layout,
+            housing and sealing interfaces, gripper integration, and key structural
+            components for compact underwater packaging.
+          engineering_problem_solved: >
+            Integrated a compact underwater platform with a practical underactuated
+            gripper while addressing internal layout, sealing, and front-end
+            packaging constraints.
+          tools_used: >
+            SolidWorks, CAD iteration, prototype-oriented mechanical design,
+            integration planning.
+          prototype_testing_assembly_evidence: >
+            System architecture definition, gripper design iteration,
+            sealing/interface design, and grasp-performance validation during
+            prototype testing.
+          personal_contribution: >
+            Complete mechanical design of the robot platform and gripper integration,
+            including major layout, sealing-interface, and packaging-related design decisions.
+        gallery:
+          - image: "pictures/1-uav/1-structure.png"
+            alt: "System architecture of the underwater robot"
+            caption: "System Architecture"
+          - image: "pictures/1-uav/uav-gripper design.png"
+            alt: "Underactuated gripper design"
+            caption: "Underactuated Gripper Design"
+          - image: "pictures/1-uav/uav-sealing design.png"
+            alt: "Sealing and internal packaging design"
+            caption: "Sealing and Internal Packaging"
+          - image: "pictures/1-uav/uav-gripper grasp performance.png"
+            alt: "Grasp test and prototype evidence"
+            caption: "Grasp Test / Prototype Evidence"
+
+      - slug: "gearbox-internship"
+        enabled: true
+        type: "Internship"
+        time: "Feb 2024 – May 2024"
+        title: "NW Planetary Gearbox Joint Module Internship"
+        subtitle: >
+          Internship project on a compact NW planetary gearbox joint module for
+          assistive robotics, covering design verification, manufacturability
+          adaptation, prototype assembly, and testing.
+        company_label: "Company"
+        companies:
+          - name: "WUJI Technology Co., Ltd."
+            style: "light_red"
+        cover:
+          image: "pictures/2-gearbox/0-planetary gearbox.png"
+          alt: "NW planetary gearbox joint module prototype"
+          label: "Planetary Gearbox"
+        details:
+          what_it_is: >
+            An internship project centered on the prototype development of a compact
+            NW planetary gearbox joint module for a powered exoskeleton application,
+            including design verification, manufacturability adaptation, assembly,
+            and testing.
+          what_i_designed: >
+            Joint-module-related structural work including preliminary
+            concept/design participation, gear-train verification support, CNC
+            component tolerance design, engineering drawings, and
+            manufacturability-oriented refinement for prototype parts.
+          engineering_problem_solved: >
+            Bridged the gap between transmission design and real prototype delivery
+            by addressing gear validation, structural strength considerations,
+            precision requirements for CNC parts, and DFM adaptation to
+            powder-metallurgy-based production constraints.
+          tools_used: >
+            Fusion 360, KISSsoft, Ansys Workbench, engineering drawing workflow,
+            DFM-oriented mechanical development.
+          prototype_testing_assembly_evidence: >
+            Prototype assembly work, gearbox-related component evidence, inspection
+            and troubleshooting work, and non-confidential workshop documentation
+            from the internship period.
+          personal_contribution: >
+            Participated deeply in the prototype-development workflow of the NW
+            planetary gearbox joint module, including verification, structural
+            design detailing, manufacturability adaptation, prototype assembly,
+            testing support, and issue analysis.
+        gallery:
+          - image: "pictures/2-gearbox/gears.png"
+            alt: "Gear samples and components"
+            caption: "Gear Samples and Components"
+          - image: "pictures/2-gearbox/assembly work.png"
+            alt: "Prototype assembly work"
+            caption: "Prototype Assembly Work"
+          - image: "pictures/2-gearbox/0-planetary gearbox.png"
+            alt: "Planetary gearbox prototype"
+            caption: "Planetary Gearbox Prototype"
+          - image: "pictures/2-gearbox/failure check with microscope.png"
+            alt: "Inspection and failure check"
+            caption: "Inspection and Failure Check"
+
+      - slug: "variable-stiffness-gripper"
+        enabled: false
+        type: "University Project / Manipulation"
+        time: ""
+        title: "Variable-Stiffness Four-Finger Gripper"
+        subtitle: "Finger structure study for stable grasping and controlled compliance."
+        cover:
+          image: "https://placehold.co/960x640/f1f2f4/222222?text=Variable+Stiffness+Gripper"
+          alt: "Variable stiffness gripper placeholder"
+          label: ""
+        tags:
+          - "Dexterous Mechanisms"
+          - "Gripper"
+          - "Testing"
+          - "Fabrication"
+        summary_brief: >
+          Built and compared a multi-finger gripper concept with configurable stiffness,
+          focusing on linkage behavior and grasp experimentation.
+        details:
+          intro: >
+            Placeholder project showing interest in dexterous mechanisms,
+            mechanical behavior, and prototype validation.
+          what_it_is: >
+            A four-finger gripper concept with variable stiffness behavior.
+          what_i_designed: >
+            Finger geometry, linkage arrangement, and test rig interfaces.
+          engineering_problem_solved: >
+            Better grasp controllability with manufacturable mechanism choices.
+          tools_used: >
+            CAD, rapid prototyping, testing notes, assembly iteration.
+          prototype_testing_assembly_evidence: >
+            Grasp trials, finger revisions, printed parts, and compliance tuning.
+          personal_contribution: >
+            Mechanism design and testing documentation.
+        gallery:
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Finger+Mechanism"
+            alt: "Finger mechanism placeholder"
+            caption: "Finger mechanism iteration and stiffness concept study."
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Grasp+Trials"
+            alt: "Grasp trials placeholder"
+            caption: "Bench grasp trials with different object shapes."
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Assembly+Parts"
+            alt: "Assembly parts placeholder"
+            caption: "Printed and assembled parts before test setup."
+
+      - slug: "wheel-leg-robot"
+        enabled: false
+        type: "Team Project / Robotics Competition"
+        time: ""
+        title: "RoboMaster Wheel-Leg Robot Project"
+        subtitle: >
+          Competition robot development with emphasis on modular mechanical architecture.
+        cover:
+          image: "https://placehold.co/960x640/f1f2f4/222222?text=Wheel-Leg+Robot"
+          alt: "Wheel-leg robot placeholder"
+          label: ""
+        tags:
+          - "RoboMaster"
+          - "Robot Module"
+          - "Teamwork"
+          - "Assembly"
+        summary_brief: >
+          Contributed through module design, structural refinement, assembly support,
+          and iterative fixes informed by real team use.
+        details:
+          intro: >
+            Placeholder competition project intended to show engineering work under
+            time constraints and real assembly pressure.
+          what_it_is: >
+            A wheel-leg robot platform prepared for team development and competition tasks.
+          what_i_designed: >
+            Mechanical subassemblies, interface updates, and protective structures.
+          engineering_problem_solved: >
+            Lower maintenance friction and clearer module interfaces.
+          tools_used: >
+            Fusion 360, workshop fabrication coordination, assembly revisions.
+          prototype_testing_assembly_evidence: >
+            Team assembly sessions, repairs, and repeated adjustment during preparation.
+          personal_contribution: >
+            Module design, documentation support, and hands-on integration work.
+        gallery:
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Robot+Frame"
+            alt: "Robot frame placeholder"
+            caption: "Wheel-leg frame structure during mid-stage integration."
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Workshop+Assembly"
+            alt: "Workshop assembly placeholder"
+            caption: "Workshop assembly and pre-competition repair session."
+          - image: "https://placehold.co/720x520/f4f5f6/222222?text=Module+Revision"
+            alt: "Module revision placeholder"
+            caption: "Revised subassembly after serviceability feedback."
+
+  other_builds:
+    number: "02"
+    title: "Other Builds / Explorations"
+    description: >
+      Smaller builds, exploratory designs, course work, and subsystem-level
+      engineering attempts that do not need the full expanded case-study format.
+    items:
+      - slug: "voron"
+        category: "DIY Build"
+        year: "2022"
+        title: "Voron 3D Printer DIY Assembly"
+        image: "https://placehold.co/960x720/f1f2f4/222222?text=Voron+3D+Printer"
+        alt: "Voron 3D printer build placeholder"
+        summary: >
+          A hands-on DIY assembly project centered on building and understanding a
+          Voron printer system, with attention to structure, motion components,
+          and practical setup details.
+
+      - slug: "gear-vision"
+        category: "Course Project"
+        year: "2025"
+        title: "Gear Parameter Identification with Classical Machine Vision"
+        image: "https://placehold.co/960x720/f1f2f4/222222?text=Gear+Machine+Vision"
+        alt: "Gear parameter identification placeholder"
+        summary: >
+          A course-design project focused on identifying gear parameters using
+          traditional machine-vision methods rather than deep learning, with
+          emphasis on geometric feature extraction and engineering interpretation.
+
+      - slug: "swerve-infantry"
+        category: "RoboMaster Subsystem"
+        year: "2024"
+        title: "Swerve Infantry Robot: Lightweight Modernized Design"
+        image: "https://placehold.co/960x720/f1f2f4/222222?text=Swerve+Infantry+Robot"
+        alt: "Swerve infantry robot subsystem placeholder"
+        collaborators: "Yuming Qin, Xu He"
+        acknowledgement: "Yujie Wu (initial design inspiration)"
+        summary: >
+          A RoboMaster subsystem project exploring a more modern lightweight
+          design approach, including a generatively designed aluminum-alloy SLM
+          gimbal bracket and a Watts-link upper/lower suspension layout with
+          longer travel accommodation.
+
+      - slug: "hero-robot"
+        category: "RoboMaster Subsystem"
+        year: "2024"
+        title: "Hero Robot: Launcher and Adaptive Suspension Mechanisms"
+        image: "https://placehold.co/960x720/f1f2f4/222222?text=Hero+Robot+Launcher"
+        alt: "Hero robot launcher and suspension placeholder"
+        collaborator: "Ruilong Hong"
+        acknowledgements: "Jiajian Fu (lead-screw pitch concept), SJTU / Shanghai Jiao Tong University"
+        summary: >
+          A RoboMaster subsystem project involving a three-friction-wheel
+          projectile launcher, adaptive suspension for a mecanum-wheel chassis,
+          and a lead-screw pitch self-locking solution to resist launch recoil.
+
+      - slug: "robotic-fish"
+        category: "Concept Build"
+        year: "2022"
+        title: "Robotic Fish Concept Design"
+        image: "https://placehold.co/960x720/f1f2f4/222222?text=Robotic+Fish"
+        alt: "Robotic fish concept design placeholder"
+        summary: >
+          A concept-design project developed to support a student innovation
+          project, focused on compact body layout, internal packaging, and
+          bio-inspired propulsion structure for a robotic fish platform.
+
+  robomaster_memory:
+    number: "03"
+    title: "RoboMaster Memory"
+    description: >
+      Selected team photos, operator moments, training work, workshop scenes,
+      and small records from my RoboMaster years.
+    items:
+      - title: "Mechanical Training for New Team Members"
+        image: "https://placehold.co/800x560/eff1f3/222222?text=Workshop+Mentoring"
+        alt: "Workshop mentoring placeholder"
+        description: >
+          Mentoring and mechanical-training sessions for newer team members,
+          including CAD habits, assembly logic, and workshop basics.
+      - title: "RoboMaster Operator / Live Competition Moment"
+        image: "https://placehold.co/800x560/eff1f3/222222?text=Competition+Moment"
+        alt: "Competition moment placeholder"
+        description: >
+          Operator-side competition moments that show real on-field participation,
+          system handling, and match-time pressure.
+      - title: "Robot Team Group Photo"
+        image: "https://placehold.co/800x560/eff1f3/222222?text=Team+Photo"
+        alt: "Team photo placeholder"
+        description: >
+          Team photos that capture shared work, long build cycles, and the social
+          side of a competition robotics group.
+      - title: "Workshop / Lab / Training Scene"
+        image: "https://placehold.co/800x560/eff1f3/222222?text=Lab+Scene"
+        alt: "Lab scene placeholder"
+        description: >
+          Workshop and lab scenes from development periods, including assembly
+          benches, late-stage fixes, and routine team work.
+
+  hobbies:
+    number: "04"
+    title: "Hobbies / Personal Side"
+    description: >
+      A lighter section to show a broader personal profile without breaking the
+      engineering tone of the page.
+    items:
+      - title: "Birding"
+        emoji: "🐦"
+        description: >
+          A long-term birding interest, with a strong habit of photographing birds
+          in the field. I am especially drawn to raptors, small woodland birds,
+          and waterbirds, and I have been gradually building a personal archive
+          of species records, field photos, and birding locations.
+      - title: "Photography"
+        emoji: "📷"
+        description: >
+          Mostly focused on nature and ecological photography, especially
+          documenting birds and their habitats. I also enjoy photographing cities,
+          architecture, and everyday human scenes, and I am still learning to do
+          that better. Portrait photography, well, is probably not my strength.
+      - title: "Tennis"
+        emoji: "🎾"
+        description: >
+          A long-standing sport interest since childhood, partly inspired by Roger
+          Federer. I enjoy the independence and elegance of tennis, as well as
+          its healthy balance between aerobic endurance and explosive movement.
+      - title: "Football"
+        emoji: "⚽"
+        description: >
+          A lifelong football fan of FC Barcelona, also happy to support KSC in
+          Germany. After hip replacement surgery I can no longer play, but still
+          deeply enjoy watching matches.
+      - title: "Travelling & Hiking"
+        emoji: "⛰️"
+        description: >
+          I enjoy traveling and hiking, especially when they connect with nature
+          observation, photography, and time outdoors.
+      - title: "Overwatch"
+        emoji: "🎮"
+        description: >
+          I enjoy the teamwork, fast decision-making, and coordinated rhythm of
+          the game. I mainly play tank, especially Wrecking Ball. I also play
+          support from time to time, but mostly just Ana.
+
+  currently_exploring:
+    number: "05"
+    title: "Currently Exploring"
+    items:
+      - emoji: "🐦"
+        text: >
+          I am currently building a birding archive website/app that can import
+          eBird data and make it easier to organize bird photos, birding records,
+          and birding-location maps.
+      - emoji: "🤖"
+        text: >
+          I am interested in the practical use of large language models and AI
+          tools, and I want to deploy a “Clawedbot” style site for generating and
+          publishing technical articles.
+      - emoji: "🦾"
+        text: >
+          I am currently learning ROS and hope to develop a deeper understanding
+          of robot-arm control and embodied intelligence.
+      - emoji: "🧠"
+        text: >
+          I am interested in reinforcement learning for training robot motion
+          strategies.
+      - emoji: "🌱"
+        text: >
+          I hope to successfully get through my first semester at KIT.
