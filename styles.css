@@ -926,6 +926,11 @@ figure {
   line-height: 1.14;
 }
 
+#formal-projects .project-main-copy h3,
+#rm-design .project-main-copy h3 {
+  font-size: clamp(1.08rem, 1.7vw, 1.34rem);
+}
+
 .project-title-single-line {
   white-space: nowrap;
 }
