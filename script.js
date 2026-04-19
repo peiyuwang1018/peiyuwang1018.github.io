@@ -2,6 +2,7 @@
 // Duplicate project cards in index.html and this script will keep working.
 document.addEventListener("DOMContentLoaded", () => {
   const cards = document.querySelectorAll("[data-project-card]");
+  const stageSections = Array.from(document.querySelectorAll("[data-stage-section]"));
   const buildCarousel = document.querySelector("[data-build-carousel]");
   const memoryCards = document.querySelectorAll("[data-memory-card]");
   const sections = document.querySelectorAll("[data-section]");
@@ -40,6 +41,194 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  const initStageSection = (section) => {
+    const stageStrip = section.querySelector("[data-stage-strip]");
+    const stageButtons = Array.from(section.querySelectorAll("[data-stage-target]"));
+    const detailStage = section.querySelector("[data-stage-detail]");
+    const detailPanels = Array.from(section.querySelectorAll("[data-stage-panel]"));
+
+    if (!stageStrip || !detailStage || !stageButtons.length || !detailPanels.length) return;
+
+    const autoDelay = 8000;
+    const switchDuration = 250;
+    let autoTimer = null;
+    let progressRaf = null;
+    let progressStart = 0;
+    let remainingTime = autoDelay;
+    let isHovered = false;
+    let isVisible = true;
+
+    const isPaused = () => isHovered || !isVisible || document.hidden;
+    const activeButton = () => stageButtons.find((button) => button.classList.contains("is-active"));
+    const sectionInViewport = () => {
+      const rect = section.getBoundingClientRect();
+      return rect.bottom > 80 && rect.top < window.innerHeight - 80;
+    };
+
+    const stopProgress = () => {
+      if (progressRaf) {
+        cancelAnimationFrame(progressRaf);
+        progressRaf = null;
+      }
+    };
+
+    const startProgress = () => {
+      stopProgress();
+      const currentButton = activeButton();
+      if (!currentButton) return;
+      progressStart = performance.now();
+
+      const tick = (now) => {
+        const currentActive = activeButton();
+        if (!currentActive) return;
+
+        const elapsed = now - progressStart;
+        const remainingRatio = Math.max(0, remainingTime / autoDelay - elapsed / autoDelay);
+        currentActive.style.setProperty("--stage-progress", String(remainingRatio));
+
+        if (remainingRatio > 0 && !isPaused()) {
+          progressRaf = requestAnimationFrame(tick);
+        }
+      };
+
+      progressRaf = requestAnimationFrame(tick);
+    };
+
+    const clearAutoTimer = () => {
+      if (autoTimer) {
+        clearTimeout(autoTimer);
+        autoTimer = null;
+      }
+      stopProgress();
+    };
+
+    const pauseAutoTimer = () => {
+      clearAutoTimer();
+      const elapsed = performance.now() - progressStart;
+      if (progressStart) {
+        remainingTime = Math.max(0, remainingTime - elapsed);
+      }
+    };
+
+    const scheduleAutoTimer = () => {
+      clearAutoTimer();
+      if (isPaused()) return;
+      startProgress();
+      autoTimer = window.setTimeout(() => {
+        advanceStage();
+      }, remainingTime);
+    };
+
+    const setActivePanel = (targetId) => {
+      stageButtons.forEach((button) => {
+        const isActive = button.dataset.stageTarget === targetId;
+        button.classList.toggle("is-active", isActive);
+        button.setAttribute("aria-selected", String(isActive));
+        button.style.setProperty("--stage-progress", isActive ? "1" : "0");
+      });
+
+      detailPanels.forEach((panel) => {
+        const isActive = panel.id === targetId;
+        panel.classList.toggle("is-active", isActive);
+        panel.hidden = !isActive;
+        if (!isActive) {
+          closeProjectCard(panel);
+        }
+      });
+
+      remainingTime = autoDelay;
+    };
+
+    const switchPanel = (targetId, options = {}) => {
+      const { animate = true, userInitiated = true } = options;
+      const targetButton = stageButtons.find((button) => button.dataset.stageTarget === targetId);
+
+      if (!targetId || !targetButton || targetButton.classList.contains("is-active")) {
+        if (userInitiated) {
+          remainingTime = autoDelay;
+          scheduleAutoTimer();
+        }
+        return;
+      }
+
+      clearAutoTimer();
+
+      if (!animate) {
+        setActivePanel(targetId);
+        scheduleAutoTimer();
+        return;
+      }
+
+      detailStage.classList.add("is-switching");
+
+      window.setTimeout(() => {
+        setActivePanel(targetId);
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            detailStage.classList.remove("is-switching");
+          });
+        });
+        scheduleAutoTimer();
+      }, switchDuration);
+    };
+
+    const advanceStage = () => {
+      const currentIndex = Math.max(
+        0,
+        stageButtons.findIndex((button) => button.classList.contains("is-active"))
+      );
+      const nextButton = stageButtons[(currentIndex + 1) % stageButtons.length];
+      const nextTarget = nextButton?.dataset.stageTarget;
+      if (nextTarget) {
+        switchPanel(nextTarget, { animate: true, userInitiated: false });
+      }
+    };
+
+    stageButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        switchPanel(button.dataset.stageTarget, { animate: true, userInitiated: true });
+      });
+    });
+
+    section.addEventListener("mouseenter", () => {
+      isHovered = true;
+      pauseAutoTimer();
+    });
+
+    section.addEventListener("mouseleave", () => {
+      isHovered = false;
+      scheduleAutoTimer();
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        pauseAutoTimer();
+      } else {
+        scheduleAutoTimer();
+      }
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          isVisible = entry.isIntersecting && entry.intersectionRatio > 0.2;
+          if (isVisible) {
+            scheduleAutoTimer();
+          } else {
+            pauseAutoTimer();
+          }
+        },
+        { threshold: [0, 0.2, 0.5] }
+      );
+      observer.observe(section);
+    }
+
+    setActivePanel(activeButton()?.dataset.stageTarget || stageButtons[0]?.dataset.stageTarget || "");
+    scheduleAutoTimer();
+  };
+
+  stageSections.forEach(initStageSection);
 
   if (buildCarousel) {
     const buildCards = Array.from(buildCarousel.querySelectorAll("[data-build-card]"));

@@ -111,7 +111,7 @@
 
     <main>
       <!-- Formal projects -->
-      <section class="content-section section-divider" id="formal-projects" data-section aria-labelledby="formal-projects-title">
+      <section class="content-section section-divider" id="formal-projects" data-section data-stage-section aria-labelledby="formal-projects-title">
         <div class="section-heading">
           <p class="section-index">01</p>
           <div>
@@ -120,9 +120,29 @@
           </div>
         </div>
 
-        <div class="project-list">
+        <div class="formal-stage-strip" data-stage-strip role="tablist" aria-label="Formal project selector">
+          <button class="formal-stage-item is-active" type="button" role="tab" aria-selected="true" aria-controls="formal-project-exosuit" data-stage-target="formal-project-exosuit">
+            <img src="pictures/4-exosuit/0-exosuit-upper wearing.png" alt="Cable-Driven Exosuit thumbnail">
+            <span>Cable-Driven Exosuit</span>
+          </button>
+          <button class="formal-stage-item" type="button" role="tab" aria-selected="false" aria-controls="formal-project-uav" data-stage-target="formal-project-uav">
+            <img src="pictures/1-uav/0-design.png" alt="Compact Tethered UAV with Underactuated Gripper thumbnail">
+            <span>Compact Tethered UAV with Underactuated Gripper</span>
+          </button>
+          <button class="formal-stage-item" type="button" role="tab" aria-selected="false" aria-controls="formal-project-gearbox" data-stage-target="formal-project-gearbox">
+            <img src="pictures/2-gearbox/0-planetary gearbox.png" alt="NW Planetary Gearbox Joint Module Internship thumbnail">
+            <span>NW Planetary Gearbox Joint Module Internship</span>
+          </button>
+          <button class="formal-stage-item" type="button" role="tab" aria-selected="false" aria-controls="formal-project-gripper" data-stage-target="formal-project-gripper">
+            <img src="pictures/3-gripper/4finger.jpg" alt="Variable-Stiffness Four-Finger Gripper thumbnail">
+            <span>Variable-Stiffness Four-Finger Gripper</span>
+          </button>
+        </div>
+
+        <div class="formal-detail-stage" data-stage-detail>
+          <div class="formal-detail-panels">
           <!-- Duplicate a full article.project-card block to add more projects -->
-          <article class="project-card" data-project-card>
+          <article class="project-card formal-detail-panel is-active" id="formal-project-exosuit" data-project-card data-stage-panel>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -165,7 +185,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-project-card>
+          <article class="project-card formal-detail-panel" id="formal-project-uav" data-project-card data-stage-panel hidden>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -210,7 +230,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-project-card>
+          <article class="project-card formal-detail-panel" id="formal-project-gearbox" data-project-card data-stage-panel hidden>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -251,7 +271,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-project-card>
+          <article class="project-card formal-detail-panel" id="formal-project-gripper" data-project-card data-stage-panel hidden>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -291,12 +311,12 @@
               </div>
             </div>
           </article>
-
+          </div>
         </div>
       </section>
 
       <!-- RM robot design -->
-      <section class="content-section section-divider" id="rm-design" data-section aria-labelledby="rm-design-title">
+      <section class="content-section section-divider" id="rm-design" data-section data-stage-section aria-labelledby="rm-design-title">
         <div class="section-heading">
           <p class="section-index">02</p>
           <div>
@@ -308,8 +328,24 @@
           </div>
         </div>
 
-        <div class="project-list">
-          <article class="project-card" data-project-card>
+        <div class="formal-stage-strip" data-stage-strip role="tablist" aria-label="RM robot design selector">
+          <button class="formal-stage-item is-active" type="button" role="tab" aria-selected="true" aria-controls="rm-project-wheel-leg" data-stage-target="rm-project-wheel-leg">
+            <img src="pictures/5-robomaster/Wheel-Leg Robot/0-infantry.png" alt="Serial leg-wheel infantry robot thumbnail">
+            <span>Serial Leg-wheel Infantry Robot</span>
+          </button>
+          <button class="formal-stage-item" type="button" role="tab" aria-selected="false" aria-controls="rm-project-swerve" data-stage-target="rm-project-swerve">
+            <img src="pictures/5-robomaster/Swerve Infantry Robot/0-infantry.jpg" alt="Swerve infantry robot thumbnail">
+            <span>Swerve Infantry Robot</span>
+          </button>
+          <button class="formal-stage-item" type="button" role="tab" aria-selected="false" aria-controls="rm-project-hero" data-stage-target="rm-project-hero">
+            <img src="pictures/5-robomaster/Hero Robot/0-hero.png" alt="Hero robot thumbnail">
+            <span>Hero Robot</span>
+          </button>
+        </div>
+
+        <div class="formal-detail-stage" data-stage-detail>
+          <div class="formal-detail-panels">
+          <article class="project-card formal-detail-panel is-active" id="rm-project-wheel-leg" data-project-card data-stage-panel>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -324,7 +360,7 @@
                   <p class="project-time">2025</p>
                 </div>
                 <h3>Serial Leg-wheel Infantry Robot: Self-righting Capability</h3>
-                <p class="project-subtitle">Competition robot development with emphasis on modular mechanical architecture, hands-on integration, and repeated refinement under team use.</p>
+                <p class="project-subtitle">A serial leg-wheel infantry robot with high terrain passability, dynamic jumping performance, and autonomous self-righting capability for RoboMaster competition use.</p>
                 <div class="people-strip" aria-label="Project collaborators">
                   <span class="people-label">Collaborator:</span>
                   <span class="person-badge">Yuming Qin</span>
@@ -345,19 +381,22 @@
               <div class="detail-grid detail-grid--stacked">
                 <div class="detail-text">
                   <ul class="detail-list">
-                    <li><strong>What it is:</strong> A wheel-leg robot platform prepared for team development and competition tasks in a RoboMaster context.</li>
-                    <li><strong>What I designed:</strong> Mechanical subassemblies, interface updates, and protective structures for a modular competition robot architecture.</li>
-                    <li><strong>Engineering problem solved:</strong> Reduced maintenance friction and improved module clarity for repeated assembly, repair, and iteration.</li>
-                    <li><strong>Tools used:</strong> Fusion 360, subsystem integration work, workshop fabrication coordination, and assembly revisions.</li>
-                    <li><strong>Prototype / testing / assembly evidence:</strong> Team assembly sessions, repairs, and repeated adjustment during preparation and use.</li>
-                    <li><strong>My personal contribution:</strong> Module design, integration support, and hands-on iteration work inside the competition robot workflow.</li>
+                    <li><strong>What it is:</strong> A serial leg-wheel infantry robot featuring high terrain passability and dynamic jumping performance. Unlike the conventional 5-bar linkage configuration, the serial leg design maintains a level chassis during acceleration and deceleration, while also enabling autonomous self-righting after a fall — preventing combat unit loss during matches.</li>
+                    <li><strong>My work:</strong> Reverse-engineered the single-leg structure based on SJTU RoboMaster Team's design; led single-side leg structural design, dynamics simulation and gas spring selection, drivetrain shaft system design, and DFM optimization of the CNC-machined hip joint frame.</li>
+                    <li><strong>Key Feature / Engineering Problem Solved:</strong> Addressed the limited approach angle on inclines and the inability to self-recover after tipping — two critical limitations of conventional 5-bar linkage leg-wheel infantry robots.</li>
+                    <li><strong>Tools Used:</strong> Fusion 360, Adams View</li>
                   </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--triptych">
+                  <figure><img src="pictures/5-robomaster/Wheel-Leg Robot/one leg design.png" alt="Single-leg structural design of the serial leg-wheel infantry robot" data-lightbox-image><figcaption>Single-Leg Structural Design</figcaption></figure>
+                  <figure><img src="pictures/5-robomaster/Wheel-Leg Robot/1-shaft system design.png" alt="Drivetrain shaft system design for the serial leg-wheel infantry robot" data-lightbox-image><figcaption>Drivetrain Shaft System</figcaption></figure>
+                  <figure><img src="pictures/5-robomaster/Wheel-Leg Robot/infantry.png" alt="Overall serial leg-wheel infantry robot configuration" data-lightbox-image><figcaption>Overall Robot Configuration</figcaption></figure>
                 </div>
               </div>
             </div>
           </article>
 
-          <article class="project-card" data-project-card>
+          <article class="project-card formal-detail-panel" id="rm-project-swerve" data-project-card data-stage-panel hidden>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -372,7 +411,7 @@
                   <p class="project-time">2024</p>
                 </div>
                 <h3>Swerve Infantry Robot: Lightweight Modernized Design</h3>
-                <p class="project-subtitle">Subsystem design study for a more modern lightweight RoboMaster infantry robot, including a generatively designed SLM gimbal bracket and longer-travel suspension layout.</p>
+                <p class="project-subtitle">A swerve infantry robot exploring carbon-fiber-tube chassis construction, Fusion 360 generative design, and SLM metal additive manufacturing — achieving ~30% gimbal bracket mass reduction and extended-travel Watts-link suspension optimized for swerve steering kinematics.</p>
                 <div class="people-strip" aria-label="Project collaborators">
                   <span class="people-label">Collaborators:</span>
                   <span class="person-badge">Yuming Qin</span>
@@ -390,22 +429,23 @@
               </div>
             </div>
             <div class="project-details">
-              <div class="detail-grid detail-grid--stacked">
+              <div class="detail-grid detail-grid--swerve-split">
                 <div class="detail-text">
                   <ul class="detail-list">
-                    <li><strong>What it is:</strong> A RoboMaster subsystem project exploring a modern lightweight infantry-robot direction with updated gimbal and suspension architecture.</li>
-                    <li><strong>What I designed:</strong> Lightweight structural concepts, a generatively designed aluminum-alloy SLM gimbal bracket, and a Watts-link upper/lower suspension layout with longer travel accommodation.</li>
-                    <li><strong>Engineering problem solved:</strong> Reduced structural mass while keeping stiffness, serviceability, and suspension packaging practical for a competition robot platform.</li>
-                    <li><strong>Tools used:</strong> CAD iteration, subsystem packaging studies, lightweight-structure exploration, and assembly-oriented design refinement.</li>
-                    <li><strong>Prototype / testing / assembly evidence:</strong> Design studies, subsystem layout reviews, and competition-context integration work.</li>
-                    <li><strong>My personal contribution:</strong> Mechanical concept development and subsystem-level design refinement for a lighter and more modern infantry platform.</li>
+                    <li><strong>What it is:</strong> A swerve-drive infantry robot exploring advanced construction techniques, including a carbon-fiber-tube chassis, generative design in Fusion 360, and metal SLM additive manufacturing for lightweighting — achieving approximately 30% mass reduction on the gimbal bracket compared to conventional carbon-plate assemblies. The robot also features a Watts-link under-swerve suspension system, delivering extended travel and near-vertical wheel motion compatible with swerve steering kinematics.</li>
+                    <li><strong>My Work:</strong> Designed the overall chassis structure; completed generative design workflows and suspension dynamics simulation; iterated linkage shaft system and bearing selection.</li>
+                    <li><strong>Key Feature / Engineering Problem Solved:</strong> Achieved significant weight reduction while enabling the robot to smoothly execute high-speed ramp jumps — rapidly closing distance to the enemy frontline during matches.</li>
+                    <li><strong>Tools Used:</strong> Fusion 360, ANSYS Mechanical</li>
                   </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--single-portrait">
+                  <figure><img src="pictures/5-robomaster/Swerve Infantry Robot/SLM Bracket.png" alt="SLM gimbal bracket and lightweight structural study for the swerve infantry robot" data-lightbox-image><figcaption>SLM Gimbal Bracket Study</figcaption></figure>
                 </div>
               </div>
             </div>
           </article>
 
-          <article class="project-card" data-project-card>
+          <article class="project-card formal-detail-panel" id="rm-project-hero" data-project-card data-stage-panel hidden>
             <button class="project-toggle" type="button" aria-expanded="false">
               <span class="toggle-icon" aria-hidden="true"></span>
               <span class="sr-only">Expand project details</span>
@@ -420,7 +460,7 @@
                   <p class="project-time">2024</p>
                 </div>
                 <h3>Hero Robot: Adaptive Suspension and Precision Launcher</h3>
-                <p class="project-subtitle">Subsystem work covering a three-friction-wheel launcher, adaptive suspension for a mecanum-wheel chassis, and recoil-resistant mechanism ideas.</p>
+                <p class="project-subtitle">A hero robot featuring a three-friction-wheel launcher with elastic pre-centering, lead-screw pitch self-locking for recoil resistance, and an adaptive mecanum suspension — achieving over 30% hit rate on a 10×20 cm target at 20 m range.</p>
                 <div class="people-strip" aria-label="Project collaborators">
                   <span class="people-label">Collaborator:</span>
                   <span class="person-badge">Ruilong Hong</span>
@@ -444,17 +484,21 @@
               <div class="detail-grid detail-grid--stacked">
                 <div class="detail-text">
                   <ul class="detail-list">
-                    <li><strong>What it is:</strong> A RoboMaster subsystem project centered on the hero robot, focusing on the launcher module and adaptive suspension mechanisms.</li>
-                    <li><strong>What I designed:</strong> Launcher-related mechanism work, adaptive suspension concepts for a mecanum chassis, and a lead-screw pitch self-locking solution to resist launch recoil.</li>
-                    <li><strong>Engineering problem solved:</strong> Improved launcher stability and chassis adaptability while reducing the risk of recoil-driven structural disturbance.</li>
-                    <li><strong>Tools used:</strong> CAD iteration, mechanism studies, structural layout refinement, and subsystem-level engineering coordination.</li>
-                    <li><strong>Prototype / testing / assembly evidence:</strong> Concept validation, subsystem integration work, and design refinements informed by RoboMaster use conditions.</li>
-                    <li><strong>My personal contribution:</strong> Mechanical design participation across launcher and suspension mechanisms, with emphasis on practical integration and recoil resistance.</li>
+                    <li><strong>What it is:</strong> This hero robot features a three-friction-wheel launcher with three elastic triggers that adaptively center and pre-position each projectile before firing. The gimbal pitch axis uses a lead-screw mechanism, leveraging mechanical self-locking to eliminate recoil-induced pitch disturbance — achieving accurate launches beyond 20 m with a hit rate above 30% on a 10×20 cm target. The chassis incorporates adaptive suspension to prevent the random slipping behavior of mecanum-wheel configurations on inclined surfaces.</li>
+                    <li><strong>My Work:</strong> Designed the projectile pre-centering mechanism and conducted extensive parameter optimization through physical testing; designed the lead-screw pitch actuation mechanism for the gimbal and a compliance buffer mount to protect the lead-screw pitch assembly from impact loads during chassis step-down maneuvers.</li>
+                    <li><strong>Key Feature / Engineering Problem Solved:</strong> Lightweight construction, robust tolerance accommodation for projectile size variation, and consistent, high-precision firing performance.</li>
+                    <li><strong>Tools Used:</strong> Fusion 360</li>
                   </ul>
+                </div>
+                <div class="gallery-grid gallery-grid--triptych">
+                  <figure><img src="pictures/5-robomaster/Hero Robot/launcher with 3 friction wheel.jpg" alt="Three-friction-wheel launcher mechanism of the hero robot" data-lightbox-image><figcaption>Launcher with 3 Friction Wheels</figcaption></figure>
+                  <figure><img src="pictures/5-robomaster/Hero Robot/pre-position trigger.jpg" alt="Elastic pre-position trigger mechanism of the hero robot" data-lightbox-image><figcaption>Pre-position Trigger</figcaption></figure>
+                  <figure><img src="pictures/5-robomaster/Hero Robot/SLM Screw pitch motor bracket.jpg" alt="SLM screw pitch motor bracket for the hero robot gimbal" data-lightbox-image><figcaption>SLM Screw-Pitch Motor Bracket</figcaption></figure>
                 </div>
               </div>
             </div>
           </article>
+          </div>
         </div>
       </section>
 
