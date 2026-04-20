@@ -21,6 +21,230 @@
     <a href="#current-focus" class="side-nav-link">Current Focus</a>
   </nav>
 
+  <div class="side-animation" aria-hidden="true">
+    <svg width="100%" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robot parade animation">
+      <title>Robot parade loop animation</title>
+      <desc>Looping animation: articulated humanoid, headless quadruped with arm, two-wheel turret robot</desc>
+
+      <style>
+        .human { animation: run-human 12s linear infinite; }
+        @keyframes run-human {
+          0% { transform: translateX(-38px); opacity: 1; }
+          22% { transform: translateX(116px); opacity: 1; }
+          22.01% { opacity: 0; }
+          100% { transform: translateX(116px); opacity: 0; }
+        }
+
+        .dog { animation: run-dog 12s linear infinite; }
+        @keyframes run-dog {
+          0% { transform: translateX(-38px); opacity: 0; }
+          22% { transform: translateX(-38px); opacity: 0; }
+          22.01% { opacity: 1; }
+          52% { transform: translateX(116px); opacity: 1; }
+          52.01% { opacity: 0; }
+          100% { transform: translateX(116px); opacity: 0; }
+        }
+
+        .turret { animation: run-turret 12s linear infinite; }
+        @keyframes run-turret {
+          0% { transform: translateX(-38px); opacity: 0; }
+          52% { transform: translateX(-38px); opacity: 0; }
+          52.01% { opacity: 1; }
+          70% { transform: translateX(34px); opacity: 1; }
+          85% { transform: translateX(38px); opacity: 1; }
+          99% { transform: translateX(116px); opacity: 1; }
+          99.01% { opacity: 0; }
+          100% { transform: translateX(116px); opacity: 0; }
+        }
+
+        .bullet1 { animation: shoot1 12s linear infinite; }
+        @keyframes shoot1 {
+          0%, 75% { opacity: 0; transform: translateX(0); }
+          75.01% { opacity: 1; transform: translateX(0); }
+          79% { opacity: 1; transform: translateX(50px); }
+          79.01%, 100% { opacity: 0; transform: translateX(50px); }
+        }
+
+        .bullet2 { animation: shoot2 12s linear infinite; }
+        @keyframes shoot2 {
+          0%, 80% { opacity: 0; transform: translateX(0); }
+          80.01% { opacity: 1; transform: translateX(0); }
+          84% { opacity: 1; transform: translateX(55px); }
+          84.01%, 100% { opacity: 0; transform: translateX(55px); }
+        }
+
+        .ua-r { animation: uaR 0.4s ease-in-out infinite alternate; }
+        .ua-l { animation: uaL 0.4s ease-in-out infinite alternate; }
+        @keyframes uaR { from { transform: rotate(-45deg); } to { transform: rotate(30deg); } }
+        @keyframes uaL { from { transform: rotate(30deg); } to { transform: rotate(-45deg); } }
+
+        .fa-r { animation: faR 0.4s ease-in-out infinite alternate; }
+        .fa-l { animation: faL 0.4s ease-in-out infinite alternate; }
+        @keyframes faR { from { transform: rotate(40deg); } to { transform: rotate(-10deg); } }
+        @keyframes faL { from { transform: rotate(-10deg); } to { transform: rotate(40deg); } }
+
+        .th-r { animation: thR 0.4s ease-in-out infinite alternate; }
+        .th-l { animation: thL 0.4s ease-in-out infinite alternate; }
+        @keyframes thR { from { transform: rotate(-40deg); } to { transform: rotate(40deg); } }
+        @keyframes thL { from { transform: rotate(40deg); } to { transform: rotate(-40deg); } }
+
+        .sh-r { animation: shR 0.4s ease-in-out infinite alternate; }
+        .sh-l { animation: shL 0.4s ease-in-out infinite alternate; }
+        @keyframes shR { from { transform: rotate(10deg); } to { transform: rotate(60deg); } }
+        @keyframes shL { from { transform: rotate(60deg); } to { transform: rotate(10deg); } }
+
+        .dog-leg-fl { animation: dogLegF 0.4s ease-in-out infinite alternate; }
+        .dog-leg-hl { animation: dogLegH 0.4s ease-in-out infinite alternate-reverse; }
+        .dog-leg-fr { animation: dogLegF2 0.4s ease-in-out infinite alternate-reverse; }
+        .dog-leg-hr { animation: dogLegH2 0.4s ease-in-out infinite alternate; }
+        @keyframes dogLegF { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+        @keyframes dogLegH { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+        @keyframes dogLegF2 { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+        @keyframes dogLegH2 { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+
+        .wheel { animation: spin 0.3s linear infinite; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+        .gun { animation: aim 0.8s ease-in-out infinite alternate; }
+        @keyframes aim {
+          from { transform: rotate(-5deg); }
+          to { transform: rotate(5deg); }
+        }
+
+        .body-bob { animation: bob 0.4s ease-in-out infinite alternate; }
+        @keyframes bob {
+          from { transform: translateY(0px); }
+          to { transform: translateY(-2px); }
+        }
+
+        .ground { stroke: #ccc; stroke-width: 0.5; }
+      </style>
+
+      <defs>
+        <clipPath id="parade-window">
+          <rect x="26" y="48" width="99" height="136" rx="0"/>
+        </clipPath>
+      </defs>
+
+      <line class="ground" x1="28" y1="175" x2="125" y2="175"/>
+
+      <g clip-path="url(#parade-window)">
+      <g class="human">
+        <g class="body-bob" transform="translate(-8 -52) scale(1.54)">
+          <ellipse cx="20" cy="130" rx="6" ry="6.5" fill="none" stroke="#555" stroke-width="1.2"/>
+          <line x1="15" y1="130" x2="22" y2="130" stroke="#555" stroke-width="0.8"/>
+          <line x1="20" y1="136.5" x2="20" y2="140" stroke="#555" stroke-width="1.2"/>
+          <rect x="14" y="140" width="12" height="16" rx="2" fill="none" stroke="#555" stroke-width="1.2"/>
+
+          <g class="ua-r" style="transform-origin: 15px 143px;">
+            <line x1="15" y1="143" x2="15" y2="150" stroke="#555" stroke-width="1.2"/>
+            <g class="fa-r" style="transform-origin: 15px 150px;">
+              <line x1="15" y1="150" x2="15" y2="157" stroke="#555" stroke-width="1.2"/>
+              <circle cx="15" cy="158.5" r="1.3" fill="none" stroke="#555" stroke-width="1"/>
+            </g>
+          </g>
+
+          <g class="ua-l" style="transform-origin: 25px 143px;">
+            <line x1="25" y1="143" x2="25" y2="150" stroke="#555" stroke-width="1.2"/>
+            <g class="fa-l" style="transform-origin: 25px 150px;">
+              <line x1="25" y1="150" x2="25" y2="157" stroke="#555" stroke-width="1.2"/>
+              <circle cx="25" cy="158.5" r="1.3" fill="none" stroke="#555" stroke-width="1"/>
+            </g>
+          </g>
+
+          <g class="th-r" style="transform-origin: 17px 156px;">
+            <line x1="17" y1="156" x2="17" y2="164" stroke="#555" stroke-width="1.5"/>
+            <circle cx="17" cy="164" r="1" fill="#555"/>
+            <g class="sh-r" style="transform-origin: 17px 164px;">
+              <line x1="17" y1="164" x2="17" y2="172" stroke="#555" stroke-width="1.5"/>
+              <line x1="14" y1="173" x2="20" y2="173" stroke="#555" stroke-width="1.5"/>
+            </g>
+          </g>
+
+          <g class="th-l" style="transform-origin: 23px 156px;">
+            <line x1="23" y1="156" x2="23" y2="164" stroke="#555" stroke-width="1.5"/>
+            <circle cx="23" cy="164" r="1" fill="#555"/>
+            <g class="sh-l" style="transform-origin: 23px 164px;">
+              <line x1="23" y1="164" x2="23" y2="172" stroke="#555" stroke-width="1.5"/>
+              <line x1="20" y1="173" x2="26" y2="173" stroke="#555" stroke-width="1.5"/>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <g class="dog">
+        <g transform="translate(-8 -44) scale(1.26)">
+          <rect x="5" y="148" width="34" height="14" rx="3" fill="none" stroke="#444" stroke-width="1.2"/>
+
+          <g>
+            <line x1="18" y1="148" x2="18" y2="140" stroke="#444" stroke-width="1.2"/>
+            <line x1="18" y1="140" x2="26" y2="134" stroke="#444" stroke-width="1.2"/>
+            <line x1="26" y1="134" x2="32" y2="137" stroke="#444" stroke-width="1"/>
+            <circle cx="18" cy="148" r="1.5" fill="#444"/>
+            <circle cx="18" cy="140" r="1.5" fill="#444"/>
+            <circle cx="26" cy="134" r="1.5" fill="#444"/>
+            <line x1="32" y1="137" x2="35" y2="134" stroke="#444" stroke-width="0.8"/>
+            <line x1="32" y1="137" x2="35" y2="139" stroke="#444" stroke-width="0.8"/>
+          </g>
+
+          <g class="dog-leg-fl" style="transform-origin: 32px 162px;">
+            <line x1="32" y1="162" x2="30" y2="170" stroke="#444" stroke-width="1.3"/>
+            <line x1="30" y1="170" x2="28" y2="175" stroke="#444" stroke-width="1.3"/>
+          </g>
+          <g class="dog-leg-fr" style="transform-origin: 36px 162px;">
+            <line x1="36" y1="162" x2="38" y2="170" stroke="#444" stroke-width="1.3"/>
+            <line x1="38" y1="170" x2="40" y2="175" stroke="#444" stroke-width="1.3"/>
+          </g>
+          <g class="dog-leg-hl" style="transform-origin: 10px 162px;">
+            <line x1="10" y1="162" x2="8" y2="170" stroke="#444" stroke-width="1.3"/>
+            <line x1="8" y1="170" x2="6" y2="175" stroke="#444" stroke-width="1.3"/>
+          </g>
+          <g class="dog-leg-hr" style="transform-origin: 14px 162px;">
+            <line x1="14" y1="162" x2="16" y2="170" stroke="#444" stroke-width="1.3"/>
+            <line x1="16" y1="170" x2="18" y2="175" stroke="#444" stroke-width="1.3"/>
+          </g>
+        </g>
+      </g>
+
+      <g class="turret">
+        <g transform="translate(-8 -48) scale(1.26)">
+          <rect x="2" y="162" width="44" height="10" rx="2" fill="none" stroke="#333" stroke-width="1.2"/>
+
+          <g style="transform-origin: 7px 172px;" class="wheel">
+            <ellipse cx="7" cy="172" rx="4" ry="4" fill="none" stroke="#333" stroke-width="1"/>
+            <line x1="4" y1="169" x2="10" y2="175" stroke="#333" stroke-width="0.7"/>
+            <line x1="4" y1="172" x2="10" y2="172" stroke="#333" stroke-width="0.7"/>
+            <line x1="4" y1="175" x2="10" y2="169" stroke="#333" stroke-width="0.7"/>
+          </g>
+
+          <g style="transform-origin: 41px 172px;" class="wheel">
+            <ellipse cx="41" cy="172" rx="4" ry="4" fill="none" stroke="#333" stroke-width="1"/>
+            <line x1="38" y1="169" x2="44" y2="175" stroke="#333" stroke-width="0.7"/>
+            <line x1="38" y1="172" x2="44" y2="172" stroke="#333" stroke-width="0.7"/>
+            <line x1="38" y1="175" x2="44" y2="169" stroke="#333" stroke-width="0.7"/>
+          </g>
+
+          <rect x="10" y="150" width="24" height="12" rx="2" fill="none" stroke="#333" stroke-width="1.2"/>
+          <ellipse cx="22" cy="150" rx="10" ry="5" fill="none" stroke="#333" stroke-width="1"/>
+          <ellipse cx="22" cy="152" rx="7" ry="3" fill="none" stroke="#333" stroke-width="0.8"/>
+
+          <g class="gun" style="transform-origin: 34px 153px;">
+            <rect x="34" y="151" width="14" height="4" rx="1" fill="none" stroke="#333" stroke-width="1"/>
+            <rect x="46" y="150.5" width="3" height="5" rx="0.5" fill="none" stroke="#333" stroke-width="0.8"/>
+          </g>
+
+          <g class="bullet1" style="transform-origin: 49px 153px;">
+            <ellipse cx="52" cy="153" rx="3" ry="1.5" fill="#555"/>
+          </g>
+          <g class="bullet2" style="transform-origin: 49px 153px;">
+            <ellipse cx="52" cy="153" rx="3" ry="1.5" fill="#555"/>
+          </g>
+        </g>
+      </g>
+      </g>
+    </svg>
+  </div>
+
   <div class="page-shell">
     <!-- Intro / first screen -->
     <header class="intro section-divider" id="intro" data-section>
@@ -806,7 +1030,7 @@
       </section>
 
       <footer class="site-footer" aria-label="Site footer">
-        <p>@ PeiyuWang 2026</p>
+        <p>© PeiyuWang 2026</p>
       </footer>
     </main>
   </div>

@@ -100,6 +100,23 @@ figure {
   width: var(--side-nav-width);
 }
 
+.side-animation {
+  position: fixed;
+  top: 50%;
+  left: 72px;
+  width: 218px;
+  transform: translateY(calc(-50% - 50px));
+  z-index: 4;
+  pointer-events: none;
+}
+
+.side-animation svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.72;
+}
+
 .side-nav-link {
   position: relative;
   padding: 2px 0 2px 12px;
@@ -538,7 +555,7 @@ figure {
 .section-index {
   position: absolute;
   top: 0.18rem;
-  left: calc(-1 * (var(--section-gutter-width, 58px) + var(--section-gutter-gap, 12px)));
+  left: calc(-1 * (var(--section-gutter-width, 58px) + var(--section-gutter-gap, 12px)) + 5px);
   width: var(--section-gutter-width, 58px);
   text-align: left;
 }
@@ -1742,6 +1759,10 @@ figure {
   }
 
   .side-nav {
+    display: none;
+  }
+
+  .side-animation {
     display: none;
   }
 
