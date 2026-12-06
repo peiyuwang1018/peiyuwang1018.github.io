@@ -469,6 +469,65 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+
+  // Featured-project media carousel: manual only (arrows, dots, keys, swipe).
+  document.querySelectorAll("[data-feature-carousel]").forEach((carousel) => {
+    const slides = Array.from(carousel.querySelectorAll(".fc-slide"));
+    const dotsBox = carousel.querySelector(".fc-dots");
+    const count = carousel.querySelector(".fc-count");
+    if (!slides.length) return;
+    let index = Math.max(0, slides.findIndex((slide) => slide.classList.contains("is-active")));
+
+    const dots = slides.map((slide, i) => {
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "fc-dot";
+      dot.setAttribute("role", "tab");
+      dot.setAttribute("aria-label", `Slide ${i + 1}`);
+      dot.addEventListener("click", () => show(i));
+      dotsBox?.appendChild(dot);
+      return dot;
+    });
+
+    function show(next) {
+      index = (next + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        const active = i === index;
+        slide.classList.toggle("is-active", active);
+        slide.setAttribute("aria-hidden", String(!active));
+        if (!active) slide.querySelectorAll("video").forEach((video) => video.pause());
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("is-active", i === index);
+        dot.setAttribute("aria-selected", String(i === index));
+      });
+      if (count) count.textContent = `${index + 1} / ${slides.length}`;
+    }
+
+    carousel.querySelector(".fc-arrow--prev")?.addEventListener("click", () => show(index - 1));
+    carousel.querySelector(".fc-arrow--next")?.addEventListener("click", () => show(index + 1));
+
+    carousel.tabIndex = -1;
+    carousel.addEventListener("keydown", (event) => {
+      if (event.target.tagName === "VIDEO") return;
+      if (event.key === "ArrowLeft") show(index - 1);
+      if (event.key === "ArrowRight") show(index + 1);
+    });
+
+    let startX = null;
+    carousel.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "touch") startX = event.clientX;
+    });
+    carousel.addEventListener("pointerup", (event) => {
+      if (startX === null) return;
+      const dx = event.clientX - startX;
+      startX = null;
+      if (Math.abs(dx) > 40) show(index + (dx < 0 ? 1 : -1));
+    });
+
+    show(index);
+  });
+
   if (!sections.length || !navLinks.length) return;
 
   const setActiveLink = (id) => {
@@ -483,21 +542,28 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   };
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      const visibleEntries = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-
-      if (visibleEntries.length) {
-        setActiveLink(visibleEntries[0].target.id);
-      }
-    },
-    {
-      rootMargin: "-20% 0px -55% 0px",
-      threshold: [0.2, 0.35, 0.6],
+  // The active link follows the last section whose top has passed 35% of the
+  // viewport height. This also works for sections taller than the screen.
+  const sectionList = Array.from(sections);
+  let navTicking = false;
+  const updateActiveLink = () => {
+    navTicking = false;
+    const line = window.innerHeight * 0.35;
+    let current = sectionList[0];
+    sectionList.forEach((section) => {
+      if (section.getBoundingClientRect().top <= line) current = section;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      current = sectionList[sectionList.length - 1];
     }
-  );
-
-  sections.forEach((section) => observer.observe(section));
+    if (current) setActiveLink(current.id);
+  };
+  window.addEventListener("scroll", () => {
+    if (!navTicking) {
+      navTicking = true;
+      requestAnimationFrame(updateActiveLink);
+    }
+  }, { passive: true });
+  window.addEventListener("resize", updateActiveLink);
+  updateActiveLink();
 });
